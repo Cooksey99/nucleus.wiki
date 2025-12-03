@@ -1,0 +1,18 @@
+## The Issue
+Over the past few years, we've watched some amazing progress with what LLMs can do. In many ways, this greatly improves productivity for many people. However, this does not come free. In the same way that calculators have made many "dumber" with quick math, I fear we're experiencing that with AI. In the case of the calculator, I believe the trade-off is much worth it. Sure, it'd be nice is everyone could quickly do math calculations without a calculator, but for the average person, they only really pull it out for one-off situations—not really impacting their life much.
+
+When it comes to AI, it's not an isolated use-case. It's something that can be used in nearly every part of life, in almost any profession. As a developer, I remember how magical it was the first time I used GitHub Copilot. It was writing basic, boilerplate logic for me. Eventually, I switched to Helix as my editor, which didn't support plugins. Because of this, I didn't have Copilot anymore. It was right then that I realized how "dumb" it was making me. I had forgotten basic syntax for things like for loops. This is absolutely terrifying, and I know I'm not the only one.
+
+Just as Uncle Ben said, with great power comes great responsibility. Exactly! LLMs have given us great power, but we haven't been using them responsibly. Whether that's us offloading all of our cognitive and creative processes, or gifting all of our private data to these AI companies, I don't think that's responsible and I don't think it will be good for us in the long run.
+
+With this in mind, I want a way to leverage AI responsibly. Sure, there's no perfect solution and many people will continue to irresponsibly abuse the power, but we need more tools and systems in place to aid learning and responsible use. 
+
+## Origin
+Before it was Nucleus, it was simply LLM Workspace. Due to the issue I touched on above, I quickly began building out a terminal tool (PTY) that was intended to act as a personalized "assistant/instructor". If I wanted to work on something, it would help with the research and gathering documentation, among other things. The goal was to create something that made me a better, more educated programmer, rather than leading me to cognitive decline.
+
+As I worked on this, it became increasingly clear that the barrier of entry is still too high. You have the option of giving up all of your privacy and/or paying large amounts of money to use large AI infrastructure, both of which generally require you to write up all of your own tooling to make these work. We're in an age now where nearly every application will have some kind of AI integration. We're all sharing LLM models, whether that's paid or open source, but we're not sharing tooling. Since I was needing to build tooling for my use case, it's probably not a bad idea to build it bigger and better, all while sharing the library.
+
+## Why?
+What if there was something that could run on anything from entry level hardware to commercial level hardware, all while giving the tooling to make these integrations happen? If you want to build something with AI integration, it should be just as quick and easy as it is to build something with any other kind of integration. There's no need to write all of your own tools just to even test that what you're building is going to work the way you want it to. When you want a server in your application, do you write it from scratch every time or do you use a library to simplify the process? 
+
+The goal for Necleus is to make AI integrations feel just like anything else you regularly build in your applications. 
